@@ -1,0 +1,59 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Cadence
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Cadence Version
+      description: Found in Settings → About (or bottom-right status bar).
+      placeholder: e.g. v2.15.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: App Area
+      options:
+        - Focus Timer / Sanctuary
+        - Focus Shield / Browser Extension
+        - Focus Log / Today Schedule
+        - Insights
+        - Calendar
+        - Tasks
+        - Miniplayer
+        - Auto-Updater / Installer
+        - Settings / Data & Storage
+        - Other
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly so we can reproduce and fix it.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Focus Shield...
+        2. Start a session...
+        3. Observe...
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?

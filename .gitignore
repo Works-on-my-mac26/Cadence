@@ -1,0 +1,7 @@
+*.exe
+*.dmg
+*.zip
+*.blockmap
+latest*.yml
+.DS_Store
+Thumbs.db

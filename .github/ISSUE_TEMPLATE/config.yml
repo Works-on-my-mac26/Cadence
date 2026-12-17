@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download Latest Release
+    url: https://github.com/Works-on-my-mac26/Cadence/releases/latest
+    about: Always download the latest Cadence installer for Windows or macOS.
+  - name: Browse Specific Release Versions
+    url: https://github.com/Works-on-my-mac26/Cadence/releases
+    about: Pick and download any specific version of Cadence.

@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an enhancement or improvement for Cadence
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like improved?
+      description: Explain the workflow or pain point this solves.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe how you envision this working inside Cadence.
+    validations:
+      required: true
