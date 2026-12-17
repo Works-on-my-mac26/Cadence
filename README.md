@@ -15,6 +15,31 @@
 
 ---
 
+## How to Install (New Users Guide)
+
+> **Where are the installer files?** Installers are hosted under **Releases** (right sidebar → **Releases**, or the download links above), not inside the top file list.
+
+### Windows 10 / 11
+1. Click [**Download for Windows (.exe)**](https://github.com/Works-on-my-mac26/Cadence/releases/latest/download/Cadence-Setup-Latest.exe) *(or open **Releases** and download `Cadence-Setup-<version>.exe` for a specific version)*.
+2. Double-click `Cadence-Setup-Latest.exe` to run the installer.
+3. If **Windows Defender SmartScreen** says *"Windows protected your PC"*, click **More info** → **Run anyway** *(Cadence is an unsigned indie build; future updates install automatically in the background)*.
+4. Finish the setup wizard and launch **Cadence**.
+
+### macOS (Apple Silicon / Intel)
+1. Download [**Cadence-Latest.dmg**](https://github.com/Works-on-my-mac26/Cadence/releases/latest/download/Cadence-Latest.dmg) from **Releases**.
+2. Open the `.dmg` and drag **Cadence** into **Applications**.
+3. On first launch, right-click **Cadence** → **Open** (or allow in **System Settings → Privacy & Security → Open Anyway**).
+
+### Optional: Focus Shield Browser Extension (Blur Unallowed Tabs)
+1. Open `chrome://extensions` (or `edge://extensions` / `brave://extensions`).
+2. Turn on **Developer mode** (top right) → click **Load unpacked**.
+3. Select the bundled folder inside your install directory:
+   ```text
+   %LOCALAPPDATA%\Programs\Cadence\resources\extensions\cadence-shield
+   ```
+
+---
+
 ## Why Cadence Over Ordinary Pomodoro Apps?
 
 Most timers just count down 25 minutes and ring a bell. **Cadence** handles the full deep-work loop:
@@ -36,8 +61,7 @@ Most timers just count down 25 minutes and ring a bell. **Cadence** handles the 
 
 ---
 
-## Downloads & Feedback
+## Support & Issues
 
-- **Always Latest:** Use the download links at the top (`Cadence-Setup-Latest.exe` / `Cadence-Latest.dmg`).
-- **Any Specific Version:** Pick any tagged build on the [**Releases**](https://github.com/Works-on-my-mac26/Cadence/releases) page.
-- **Found a Bug?** Open a report under [**Issues**](https://github.com/Works-on-my-mac26/Cadence/issues/new/choose).
+- **Download Any Version:** [**All Releases**](https://github.com/Works-on-my-mac26/Cadence/releases)
+- **Found a Bug or Request?** [**Open an Issue**](https://github.com/Works-on-my-mac26/Cadence/issues/new/choose)
