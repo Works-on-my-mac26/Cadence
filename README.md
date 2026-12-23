@@ -101,3 +101,4 @@ Most timers just count down 25 minutes and ring a bell. **Cadence** handles the 
 
 - **Download Any Version:** [**All Releases**](https://github.com/Works-on-my-mac26/Cadence/releases)
 - **Found a Bug or Request?** [**Open an Issue**](https://github.com/Works-on-my-mac26/Cadence/issues/new/choose)
+- **Privacy Policy:** [**PRIVACY.md**](https://github.com/Works-on-my-mac26/Cadence/blob/main/PRIVACY.md)
